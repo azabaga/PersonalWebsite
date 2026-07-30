@@ -1,7 +1,13 @@
+import toeflCertificatePdf from "../../Osman Azabagic TOEFL.pdf";
+
 export type SkillGroup = {
   title: string;
   emphasis: string;
   items: string[];
+  downloads?: Array<{
+    label: string;
+    href: string;
+  }>;
 };
 
 export const skillGroups: SkillGroup[] = [
@@ -48,6 +54,12 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Spoken Languages",
     emphasis: "Verified from CV sources",
-    items: ["Bosnian", "English", "German (CV-reported in separate source)"],
+    items: ["Bosnian - Native", "English - C1", "German - B2"],
+    downloads: [
+      {
+        label: "Download TOEFL iBT score report (C1, 110/120)",
+        href: toeflCertificatePdf,
+      },
+    ],
   },
 ];
