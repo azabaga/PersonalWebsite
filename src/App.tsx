@@ -1,6 +1,7 @@
 import { Menu, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { AboutSection } from "./sections/AboutSection";
+import { AchievementsSection } from "./sections/AchievementsSection";
 import { CareerDirectionSection } from "./sections/CareerDirectionSection";
 import { ContactSection } from "./sections/ContactSection";
 import { EducationSection } from "./sections/EducationSection";
@@ -13,6 +14,7 @@ import "./styles/app.css";
 
 const navigationItems = [
   { label: "About", href: "#about" },
+  { label: "Achievements", href: "#achievements" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
@@ -157,6 +159,7 @@ export default function App() {
       <main id="main-content">
         <HeroSection />
         <AboutSection />
+        <AchievementsSection />
         <ExperienceSection />
         <ProjectsSection />
         <SkillsSection />
