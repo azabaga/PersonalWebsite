@@ -14,6 +14,65 @@ export type ProjectItem = {
 
 export const projects: ProjectItem[] = [
   {
+    name: "Unified Eligibility Processing",
+    category: "Backend architecture",
+    status: "Production",
+    summary:
+      "Production platform work focused on simplifying multi-sponsor eligibility processing through more reusable backend pipeline design.",
+    problem:
+      "Eligibility workflows often accumulate sponsor-specific branching logic that makes change management and maintenance harder over time.",
+    implementation:
+      "Contributed metadata and processing-pipeline design that reduced repeated sponsor-specific flow logic and supported a more maintainable backend path.",
+    decisions:
+      "Presented as a confidentiality-safe production summary that keeps the architecture tradeoff and technical direction while removing internal platform details.",
+    technologies: [
+      "Kafka",
+      "Metadata-driven design",
+      "Data pipelines",
+      "Schema design",
+      "Distributed systems",
+    ],
+    placeholderNote:
+      "Internal work summary only. No public repository or live demo is included.",
+  },
+  {
+    name: "Production Reliability and Incident Response",
+    category: "Production reliability",
+    status: "Production",
+    summary:
+      "Production engineering work across ingestion, enrollment, and cross-system workflows with a focus on reliability, debugging, and safe change delivery.",
+    problem:
+      "High-volume production systems need more than feature delivery; they need careful debugging, safe rollouts, observability, and data-integrity controls.",
+    implementation:
+      "Investigated client-impacting production issues, fixed message-flow and data-consistency failures, improved rollout safety, and helped verify releases.",
+    decisions:
+      "Positioned here as professional production work because it demonstrates operational ownership, debugging depth, and risk-aware engineering under live-system constraints.",
+    technologies: [
+      "Incident response",
+      "Observability",
+      "Release verification",
+      "Root-cause analysis",
+      "Data integrity",
+    ],
+    placeholderNote:
+      "This is a confidentiality-safe summary of professional work rather than a standalone public repo.",
+  },
+  {
+    name: "Event-Driven ETL Backend",
+    category: "Backend and distributed systems",
+    status: "Completed",
+    summary:
+      "ETL backend for CSV ingestion, validation, Kafka publication, and separate handling of valid and invalid records.",
+    problem:
+      "Data ingestion systems need to process file uploads reliably while preserving validation outcomes and keeping downstream consumers decoupled.",
+    implementation:
+      "Implemented CSV upload handling, validation paths, message publication, and split persistence behavior for valid and rejected data paths.",
+    decisions:
+      "Used event publication to keep downstream processing loosely coupled and made invalid data handling a first-class concern rather than an afterthought.",
+    technologies: ["Java", "Kafka", "ETL", "CSV", "Validation", "REST APIs"],
+    placeholderNote: "TODO: Add a public repository URL if this project is available for sharing.",
+  },
+  {
     name: "LMU Race Ops",
     category: "Web application",
     status: "Completed",
@@ -34,64 +93,5 @@ export const projects: ProjectItem[] = [
       "Docker Compose",
     ],
     githubUrl: "https://github.com/azabaga/lmu-race-ops",
-  },
-  {
-    name: "Event-Driven ETL Backend",
-    category: "Backend and distributed systems",
-    status: "Completed",
-    summary:
-      "ETL backend for CSV ingestion, validation, Kafka publication, and separate handling of valid and invalid records.",
-    problem:
-      "Data ingestion systems need to process file uploads reliably while preserving validation outcomes and keeping downstream consumers decoupled.",
-    implementation:
-      "Implemented CSV upload handling, validation paths, message publication, and split persistence behavior for valid and rejected data paths.",
-    decisions:
-      "Used event publication to keep downstream processing loosely coupled and made invalid data handling a first-class concern rather than an afterthought.",
-    technologies: ["Java", "Kafka", "ETL", "CSV", "Validation", "REST APIs"],
-    placeholderNote: "TODO: Add a public repository URL if this project is available for sharing.",
-  },
-  {
-    name: "Unified Eligibility Processing",
-    category: "Professional case study",
-    status: "Production",
-    summary:
-      "Generalized case study of architecture work for multi-sponsor eligibility processing in a production platform.",
-    problem:
-      "Eligibility workflows often accumulate sponsor-specific branching logic that makes change management and maintenance harder over time.",
-    implementation:
-      "Contributed metadata and pipeline design work that enabled a more reusable processing path instead of repeating custom logic per sponsor.",
-    decisions:
-      "The public case study keeps the architecture theme and engineering tradeoff, while removing internal platform names and proprietary details.",
-    technologies: [
-      "Kafka",
-      "Metadata-driven design",
-      "Data pipelines",
-      "Schema design",
-      "Distributed systems",
-    ],
-    placeholderNote:
-      "Internal work summary only. No public repository or live demo is included.",
-  },
-  {
-    name: "Production Reliability and Incident Response",
-    category: "Operational engineering",
-    status: "Ongoing",
-    summary:
-      "Ongoing reliability work across ingestion, enrollment, and cross-system data workflows in production.",
-    problem:
-      "High-volume production systems need more than feature delivery; they need careful debugging, safe rollouts, observability, and data-integrity controls.",
-    implementation:
-      "Investigated client-impacting production issues, fixed message-flow and data-consistency failures, improved rollout safety, and helped verify releases.",
-    decisions:
-      "Presented here as an engineering portfolio item because the work demonstrates debugging depth, risk management, and operational ownership.",
-    technologies: [
-      "Incident response",
-      "Observability",
-      "Release verification",
-      "Root-cause analysis",
-      "Data integrity",
-    ],
-    placeholderNote:
-      "This is a confidentiality-safe summary of professional work rather than a standalone public repo.",
   },
 ];

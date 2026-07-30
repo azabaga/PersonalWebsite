@@ -1,3 +1,4 @@
+import { Download } from "lucide-react";
 import { Section } from "../components/Section";
 import { skillGroups } from "../data/skills";
 import styles from "../styles/cards.module.css";
@@ -17,6 +18,16 @@ export function SkillsSection() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+            {group.downloads?.length ? (
+              <div className={styles.linkRow}>
+                {group.downloads.map((download) => (
+                  <a key={download.href} href={download.href} download>
+                    <Download size={16} aria-hidden="true" />
+                    {download.label}
+                  </a>
+                ))}
+              </div>
+            ) : null}
           </article>
         ))}
       </div>

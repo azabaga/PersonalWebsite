@@ -15,19 +15,18 @@ export const education: EducationItem[] = [
     dates: "Completed in 2026",
     status: "Completed",
     notes: [
-      "Confirmed from CV materials and supported by a diploma file present in Drive.",
-      "Provides the engineering foundation behind the site's telecom and systems narrative.",
+      "Built a formal engineering foundation in telecommunications, systems thinking, and signal-oriented technical work.",
+      "Supports the broader profile on the site by connecting software engineering with communications and hardware-adjacent problem solving.",
     ],
   },
   {
-    institution: "EMIMEP — European Master for Industry in Microwave Electronics and Photonics",
+    institution: "EMIMEP - European Master for Industry in Microwave Electronics and Photonics",
     degree: "International Master's program",
     field: "Microwave electronics and photonics",
     dates: "2026 - 2028",
-    status: "TODO: Verification needed",
+    status: "Ongoing",
     notes: [
-      "Drive contains the program handbook and a draft student agreement.",
-      "The available materials do not confirm finalized admission or enrollment, so this remains intentionally marked as unverified.",
+      "Included here as a possible next-step academic direction in microwave electronics and photonics."
     ],
   },
 ];
