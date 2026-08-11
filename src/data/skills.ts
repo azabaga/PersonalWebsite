@@ -1,4 +1,4 @@
-import toeflCertificatePdf from "../../Osman Azabagic TOEFL.pdf";
+import toeflCertificatePdf from "../assets/pdfs/Osman Azabagic TOEFL.pdf";
 
 export type SkillGroup = {
   title: string;
@@ -34,17 +34,17 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Cloud, DevOps, and Observability",
     emphasis: "Professional production experience",
-    items: ["AWS RDS", "Terraform", "Airflow", "Kubernetes", "New Relic", "Feature flags"],
+    items: ["AWS RDS", "Terraform", "Airflow", "Kubernetes", "New Relic", "Unleash Feature flags"],
   },
   {
     title: "Embedded Systems and Electronics",
     emphasis: "Academic familiarity and engineering direction",
-    items: ["Electronics fundamentals", "Systems thinking", "Hardware-adjacent problem solving", "TODO: Add specific embedded tools if public"],
+    items: ["STM32", "ESP32", "Hardware-adjacent problem solving", "Eagle"],
   },
   {
     title: "Telecommunications and Signal-Oriented Engineering",
     emphasis: "Academic background and current interest",
-    items: ["Telecommunications engineering", "Communications systems", "RF-adjacent interests", "DSP-adjacent interests", "Photonics-related graduate direction pending verification"],
+    items: ["Python NumPy and SciPy", "Matlab", "Wireshark", "Cisco Packet Tracer", "Osciloscope Usage"],
   },
   {
     title: "Tools and Collaboration",

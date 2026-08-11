@@ -1,3 +1,5 @@
+import cvPdf from "../assets/pdfs/Azabagic_Osman_CV.pdf";
+
 export const siteConfig = {
   personName: "Osman Azabagic",
   title: "Software Engineer",
@@ -11,15 +13,14 @@ export const siteConfig = {
   location: "Bosnia and Herzegovina",
   employer: "Personify Health",
   roleStartYear: "2023",
-  cvDownloadPath: "/osman-azabagic-public-cv.txt",
+  cvDownloadPath: cvPdf,
   canonicalUrl: "https://<github-username>.github.io/<repository-name>/",
-  repoUrl: "https://github.com/<github-username>/<repository-name>",
-  availability: "TODO: Add availability or relocation details if you want them public.",
+  repoUrl: "https://github.com/<github-username>/<repository-name>"
 };
 
 export const heroStats = [
   { label: "Years in domain", value: "3+" },
-  { label: "Production incidents resolved", value: "49+" },
+  { label: "Production incidents resolved", value: "200+" },
   { label: "Production releases verified", value: "8+" },
   { label: "Merge requests reviewed in source analysis", value: "185+" },
 ];
@@ -41,5 +42,5 @@ export const careerDirection = {
 
 export const contactNotes = [
   "The site includes only public-safe contact details.",
-  "A polished PDF CV can be added later if you want a more formal downloadable version than the current sanitized text CV.",
+  "A polished PDF CV is available directly through the site's download links.",
 ];

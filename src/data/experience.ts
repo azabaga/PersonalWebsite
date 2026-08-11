@@ -11,7 +11,7 @@ export type ExperienceItem = {
 export const experience: ExperienceItem[] = [
   {
     company: "Personify Health",
-    role: "Backend Software Engineer",
+    role: "Medior Software Engineer",
     dates: "2023 - Present",
     domain: "Eligibility, enrollment, biometrics, and rewards data systems",
     summary:
@@ -24,15 +24,18 @@ export const experience: ExperienceItem[] = [
       "PostgreSQL",
       "AWS SNS/SQS",
       "Airflow",
-      "Terraform",
+      "New Relic",
       "REST APIs",
     ],
     highlights: [
-      "Built and maintained backend services for large-scale file-ingestion and eligibility-processing workflows.",
-      "Worked across scheduled ETL pipelines and event-driven processing models, including Kafka-based integrations and AWS messaging patterns.",
-      "Resolved recurring production issues in data pipelines, including data-integrity gaps, message-flow failures, and file-processing bottlenecks.",
-      "Designed and delivered changes for unified eligibility-processing capabilities that reduced sponsor-specific one-off logic.",
-      "Owned release verification across multiple production deployments and contributed to safe rollout patterns through testing and feature-flag discipline.",
+      "Developed and maintained 2 ETL ingestion systems that support ingestion of files with more than 5 million rows.",
+      "Implemented and maintained data messaging of ingested data to 5+ downstream systems by creating 10+ Apache Kafka and SNS/SQS topics.",
+      "Built and maintained backend services for 5+ downstream data workflows across Java/Kotlin services and scheduled ingestion pipelines.",
+      "Orchestrated ETL Ingestion through Apache Airflow, writing and maintaining more than 40+ DAGs.",
+      "Improved upstream and downstream processing times by up to 80% by implementing CDC topics to replace API calls and reading records from the database instead of loading them into memory",
+      "Resolved 200+ production incidents with upstream and downstream data processing issues by fixing wrong data, reprocessing files and fixing code bugs to create a long term fix. Regularly presented root-cause analysis, business impact, and remediation plans to managers.",
+      "Applied Claude Code and Codex in day-to-day development workflows, using MCP integrations for GitLab code review, New Relic production monitoring and troubleshooting, and implementation of Jira ticket requirements.",
+      "Built an AI-powered morning monitoring workflow that reads New Relic data, runs NRQL queries across two applications, and posts a Microsoft Teams summary with key health and status information.",
     ],
   },
 ];
