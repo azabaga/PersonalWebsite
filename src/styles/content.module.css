@@ -3,6 +3,16 @@
   gap: var(--space-4);
 }
 
+.aboutGrid {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.aboutCopy {
+  display: grid;
+  gap: var(--space-3);
+}
+
 .aboutIntroPanel {
   border: var(--border-width) solid var(--border);
   border-radius: var(--radius);
@@ -30,7 +40,7 @@
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.45;
-  max-width: 31ch;
+  max-width: 48ch;
 }
 
 .lead,
@@ -51,7 +61,28 @@
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.55;
-  max-width: 46ch;
+  max-width: 72ch;
+}
+
+.aboutGallery {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.photoCard {
+  margin: 0;
+  overflow: hidden;
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 0.95 / 1;
+  object-fit: cover;
 }
 
 .directionPanel {
@@ -65,5 +96,19 @@
 @media (min-width: 900px) {
   .aboutIntroPanel {
     padding: var(--space-6);
+  }
+
+  .aboutGrid {
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 860px) {
+  .aboutGallery {
+    grid-template-columns: 1fr;
+  }
+
+  .photo {
+    aspect-ratio: 4 / 3;
   }
 }

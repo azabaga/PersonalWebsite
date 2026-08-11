@@ -2,7 +2,7 @@ import { ExternalLink, Trophy } from "lucide-react";
 import { Section } from "../components/Section";
 import { TagList } from "../components/TagList";
 import { achievements } from "../data/achievements";
-import innovationImage from "../../DSC_8120.webp";
+import innovationImage from "../assets/images/DSC_8120.webp";
 import styles from "../styles/achievements.module.css";
 
 export function AchievementsSection() {
@@ -58,7 +58,6 @@ export function AchievementsSection() {
             <div className={styles.videoBlock}>
               <div className={styles.videoHeader}>
                 <p className={styles.kicker}>Project video</p>
-                <p className={styles.videoNote}>Embedded YouTube player, fully static and GitHub Pages compatible.</p>
               </div>
               <div className={styles.videoFrame}>
                 <iframe

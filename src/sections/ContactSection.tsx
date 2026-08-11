@@ -24,7 +24,6 @@ export function ContactSection() {
             <MapPin size={16} aria-hidden="true" /> {siteConfig.location}
           </span>
         </div>
-        <p className={styles.todo}>{siteConfig.availability}</p>
         <ul className={styles.bullets}>
           {contactNotes.map((note) => (
             <li key={note}>{note}</li>
